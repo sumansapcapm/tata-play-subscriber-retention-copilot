@@ -1,2 +1,11 @@
-# tata-play-subscriber-retention-copilot
-Capstone project for Tata play subscriber retention and support copilot
+Capstone Project
+Student Information
+Project Overview
+Environment Setup
+Reproduce
+Part A
+Part B
+Part C
+Part D
+Results
+References
